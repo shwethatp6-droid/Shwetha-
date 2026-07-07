@@ -82,6 +82,6 @@ def pytest_runtest_makereport(item, call):
         if driver:
             time.sleep(1)
             screenshot = driver.get_screenshot_as_base64()
-            report.extra.append(pytest_html.extras.image(screenshot, 'Screenshot on Failure'))
+            report.extra.append(pytest_html.extras.image(screenshot, 'Sc5he'))
 
     setattr(item, "rep_" + report.when, report)

@@ -38,3 +38,8 @@ environments:
     password: "prod_pass"
 
     wego:
+
+  #Sapna_book_house Project
+  sapna:
+    base_url: "https://www.sapnaonline.com/"
+
